@@ -3,17 +3,17 @@
   Cada linha nessa área representa meu processo de aprendizado e evolução na tecnologia.
 
   COMO ESTE README FUNCIONA
-  - assets/   → imagens que eu desenhei em SVG (banner, botões, seções, projetos, rodapé).
+  - assets/   → imagens em SVG (modelo do banner, botões, seções, projetos, rodapé).
                  Para mudar um texto, abra o .svg e edite o que está entre <text> e </text>.
-  - profile/  → imagens geradas sozinhas todo dia (estatísticas e cobrinha). Não edite na mão.
+  - profile/  → imagens geradas sozinhas todo dia (banner, estatísticas e cobrinha). Não edite na mão.
   - scripts/stats.mjs + .github/workflows/perfil.yml → o código que gera a pasta profile/.
   O GitHub não deixa usar CSS/JavaScript direto no README, por isso o visual fica dentro dos SVGs.
 -->
 
 <div align="center">
 
-<!-- BANNER ANIMADO (frases trocando, camaleão mudando de cor, ondas, vagalumes) -->
-<img src="assets/header.svg" width="100%" alt="Gustavo Steferson — Cofundador da SHINNARE · Tecnologia, automação e dados · Adaptar é a nossa natureza."/>
+<!-- BANNER DA SHINNARE: gerado todo dia a partir de assets/banner-modelo.svg (com seguidores e contribuições atualizados) -->
+<img src="profile/banner.svg" width="100%" alt="SHINNARE — Gustavo Steferson · Cofundador da SHINNARE · Tecnologia, automação e dados · Adaptar é a nossa natureza."/>
 
 <br/><br/>
 
@@ -26,8 +26,7 @@
 
 <br/><br/>
 
-<!-- CONTADORES: seguidores (shields.io) e visitas (hits.sh). extraCount=3 mantém as visitas que você já tinha -->
-<img src="https://img.shields.io/github/followers/RaioWhitex?label=SEGUIDORES&style=for-the-badge&labelColor=0a0a0a&color=d4af37&logo=github&logoColor=d4af37" alt="Seguidores"/>
+<!-- VISITAS (hits.sh). Seguidores e contribuições já aparecem dentro do banner. extraCount=3 mantém as visitas que você já tinha -->
 <img src="https://hits.sh/github.com/RaioWhitex.svg?style=for-the-badge&label=VISITAS%20AO%20PERFIL&labelColor=0a0a0a&color=d4af37&extraCount=3" alt="Visitas ao perfil"/>
 
 <br/><br/>
