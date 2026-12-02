@@ -1,4 +1,4 @@
-// Gera profile/stats.svg (estatísticas no tema preto e dourado) a partir da API do GitHub.
+// Gera profile/stats.svg (estatísticas no tema preto e dourado) e profile/banner.svg (banner com contadores) a partir da API do GitHub.
 // Roda pelo GitHub Actions (.github/workflows/perfil.yml). Não precisa instalar nada: usa só o Node.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
@@ -220,4 +220,9 @@ function mock(query) {
 const dados = await coletar();
 mkdirSync("profile", { recursive: true });
 writeFileSync("profile/stats.svg", desenhar(dados));
+
+// Banner da SHINNARE: copia o modelo trocando os contadores pelos números reais
+const total = dados.dias.reduce((s, [, n]) => s + n, 0);
+const modelo = readFileSync("assets/banner-modelo.svg", "utf8");
+writeFileSync("profile/banner.svg", modelo.replaceAll("{{SEGUIDORES}}", num(dados.seguidores)).replaceAll("{{CONTRIBUICOES}}", num(total)));
 console.log("profile/stats.svg gerado:", dados.dias.length, "dias,", Object.keys(dados.langs).length, "linguagens");
