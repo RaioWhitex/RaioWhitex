@@ -10,6 +10,8 @@ on:
   push:
     branches: [main]
 
+concurrency: perfil          # nunca roda duas vezes ao mesmo tempo
+
 jobs:
   atualizar:
     runs-on: ubuntu-latest
@@ -40,4 +42,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
           git commit -m "Atualiza estatísticas do perfil" || exit 0
+          git pull --rebase origin main   # pega mudanças que chegaram enquanto rodava
           git push
