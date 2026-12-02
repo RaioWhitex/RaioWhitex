@@ -65,15 +65,15 @@
 <text x="70.5" y="418" class="t600" font-size="13" fill="#f5f5f5">CSS</text>
 <text x="471.5" y="418" text-anchor="end" class="t600" font-size="12.5" fill="#f5d27a">32,4%</text>
 <rect x="70.5" y="426" width="401" height="8" rx="4" fill="#232323"/>
-<rect class="grow" style="animation-delay:0.3s" x="70.5" y="426" width="130.1" height="8" rx="4" fill="#f5d27a"/>
+<rect class="grow" style="animation-delay:0.3s" x="70.5" y="426" width="130.0" height="8" rx="4" fill="#f5d27a"/>
 <text x="70.5" y="456" class="t600" font-size="13" fill="#f5f5f5">HTML</text>
 <text x="471.5" y="456" text-anchor="end" class="t600" font-size="12.5" fill="#f5d27a">23,9%</text>
 <rect x="70.5" y="464" width="401" height="8" rx="4" fill="#232323"/>
-<rect class="grow" style="animation-delay:0.42s" x="70.5" y="464" width="95.9" height="8" rx="4" fill="#e0b341"/>
+<rect class="grow" style="animation-delay:0.42s" x="70.5" y="464" width="95.8" height="8" rx="4" fill="#e0b341"/>
 <text x="70.5" y="494" class="t600" font-size="13" fill="#f5f5f5">JavaScript</text>
 <text x="471.5" y="494" text-anchor="end" class="t600" font-size="12.5" fill="#f5d27a">21,7%</text>
 <rect x="70.5" y="502" width="401" height="8" rx="4" fill="#232323"/>
-<rect class="grow" style="animation-delay:0.54s" x="70.5" y="502" width="87.0" height="8" rx="4" fill="#c9982a"/>
+<rect class="grow" style="animation-delay:0.54s" x="70.5" y="502" width="87.1" height="8" rx="4" fill="#c9982a"/>
 <text x="70.5" y="532" class="t600" font-size="13" fill="#f5f5f5">Java</text>
 <text x="471.5" y="532" text-anchor="end" class="t600" font-size="12.5" fill="#f5d27a">18,8%</text>
 <rect x="70.5" y="540" width="401" height="8" rx="4" fill="#232323"/>
