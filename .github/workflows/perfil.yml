@@ -1,0 +1,43 @@
+# Atualiza sozinho as imagens da pasta profile/ (estatísticas e cobrinha).
+# Roda todo dia, quando você altera o repositório e quando você clica em "Run workflow" na aba Actions.
+
+name: Atualizar perfil
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # todo dia às 03:00 de Brasília (06:00 UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write      # permissão para salvar as imagens geradas no repositório
+
+    steps:
+      - uses: actions/checkout@v6
+
+      # Estatísticas no tema preto e dourado (código em scripts/stats.mjs)
+      - name: Gerar estatísticas
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Cobrinha dourada comendo o gráfico de contribuições (versão clara e escura)
+      - name: Gerar cobrinha
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg?color_snake=#9a7420&color_dots=#ebedf0,#f3e2b0,#e6c66a,#c9982a,#8a6d1f
+            profile/snake-dark.svg?color_snake=#f5d27a&color_dots=#161616,#4d3f17,#8a6d1f,#c9982a,#f5d27a
+
+      - name: Salvar imagens
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Atualiza estatísticas do perfil" || exit 0
+          git push
