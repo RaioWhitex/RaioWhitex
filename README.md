@@ -1,8 +1,8 @@
-<!-- Olá Mundo, e Olá caro leitor, agradeço pelo seu interesse em explorar minhas linhas de código. Cada linha nessa áraa representa meu processo de aprendizado e evolução na tecnologia. -->
+<!-- Olá Mundo, e Olá caro leitor, agradeço pelo seu interesse em explorar minhas linhas de código. Cada linha nessa área representa meu processo de aprendizado e evolução na tecnologia. -->
 
 <h1 align="center">Olá, eu sou o Gustavo Steferson</h1>
 
-<p>Atualmente curso Análise e Desenvolvimento de Sistemas, com foco no desenvolvimento de soluções técnológicas eficientes e escaáveis. Ao longo da graduação, venho adquirindo experiência em lógica de programação, desenvolvimento de programação, desenvolvimento de software, moldagem e gerenciamento de banco de dados, além de fundamento de engenharia de software.</p>
+<p>Atualmente curso Análise e Desenvolvimento de Sistemas, com foco no desenvolvimento de soluções tecnológicas eficientes e escaláveis. Ao longo da graduação, venho adquirindo experiência em lógica de programação, desenvolvimento de software, modelagem e gerenciamento de banco de dados, além de fundamentos de engenharia de software.</p>
 
 <h2 align="center">Formações Acadêmicas</h2>
 
@@ -11,52 +11,272 @@
 
 <h2 align="center">Experiências</h2>
 
-- 🍽️🔥 Estágiario no **Mania de Churrasco**
+- 🍽️🔥 Estagiário no **Mania de Churrasco**
 - 💼💰 Cobrador de Crédito na **Localcred**
 
 <h2 align="center">Objetivos</h2>
 
 <p>Meu objetivo é atuar na área de tecnologia da informação, com o objetivo de desenvolver minhas habilidades técnicas, adquirir experiência prática e contribuir de forma eficiente para os resultados da empresa.</p>
 
-<h2 align="center">Ferramentas de Escritorio</h2>
+<!--
+  COMO FUNCIONAM AS TABELAS DE FERRAMENTAS:
+  <table> = a tabela inteira
+  <tr>    = uma linha (uma ferramenta)
+  <td>    = uma célula (coluna 1: ícone | coluna 2: nome | coluna 3: nível)
+  Para adicionar uma ferramenta nova, copie um bloco inteiro de <tr> até </tr> e troque o link, o ícone, o nome e o nível.
 
-<p align="center">
-  <a href="https://www.flaticon.com/br/icones-gratis/html">
-  <img width="40" src="https://github.com/user-attachments/assets/0e8ebbf2-9c3a-437a-9f02-d6130f93c883" /></a>
-  
-  <a href="https://www.flaticon.com/br/icones-gratis/html">
-  <img width="40" src="https://github.com/user-attachments/assets/8dea805e-fbaf-4fae-8eb2-c2f5924554f4" /></a>
-  
-  <a href="https://www.flaticon.com/br/icones-gratis/javascript">
-  <img width="40" src="https://github.com/user-attachments/assets/7bdbf40e-fc51-48d9-9c44-7d7d3be1a6e0" /></a>
+  COMO FUNCIONAM OS ÍCONES:
+  Todos vêm do Iconify, sempre no formato: https://api.iconify.design/COLEÇÃO/NOME.svg
+  Para achar outros ícones, pesquise em https://icon-sets.iconify.design
+  Ícones de uma cor só aceitam ?color=%23HEX no final (%23 é o "#" escrito para URL). Ex.: ?color=%2310a37f
+-->
 
-  <a href="https://icons8.com/icons/set/pycharm">
-  <img width="40" src=https://img.icons8.com/?size=100&id=Ny0t2MYrJ70p&format=png&color=000000" /></a>
-  
-</p>
+<h2 align="center">Ferramentas de Escritório</h2>
+
+<table align="center">
+  <tr>
+  <td>
+  <a href="https://www.microsoft.com/pt-br/microsoft-365/word" target="_blank"><img width="40" src="https://api.iconify.design/vscode-icons/file-type-word.svg" /></a>
+  </td>
+  <td>
+      <strong>Word</strong>
+  </td>
+  <td>
+      ⭐⭐ Intermediário
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://www.microsoft.com/pt-br/microsoft-365/excel" target="_blank"><img width="40" src="https://api.iconify.design/vscode-icons/file-type-excel.svg" /></a>
+  </td>
+  <td>
+      <strong>Excel</strong>
+  </td>
+  <td>
+      ⭐⭐ Intermediário
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://www.microsoft.com/pt-br/microsoft-365/powerpoint" target="_blank"><img width="40" src="https://api.iconify.design/vscode-icons/file-type-powerpoint.svg" /></a>
+  </td>
+  <td>
+      <strong>PowerPoint</strong>
+  </td>
+  <td>
+      ⭐⭐ Intermediário
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://www.microsoft.com/pt-br/power-platform/products/power-bi" target="_blank"><img width="40" src="https://api.iconify.design/devicon/powerbi.svg" /></a>
+  </td>
+  <td>
+      <strong>Power BI</strong>
+  </td>
+  <td>
+      ⭐⭐ Intermediário
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://www.microsoft.com/pt-br/microsoft-365/outlook" target="_blank"><img width="40" src="https://api.iconify.design/vscode-icons/file-type-outlook.svg" /></a>
+  </td>
+  <td>
+      <strong>Outlook</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://www.microsoft.com/pt-br/microsoft-365/publisher" target="_blank"><img width="40" src="https://api.iconify.design/vscode-icons/file-type-publisher.svg" /></a>
+  </td>
+  <td>
+      <strong>Publisher</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+</table>
 
 <h2 align="center">Ferramentas de Desenvolvimento</h2>
 
-<p align="center">
-  <a href="https://www.flaticon.com/br/icones-gratis/html">
-  <img width="40" src="https://github.com/user-attachments/assets/c73e0bb0-c507-4579-9581-52dbfce07fbb" /></a>
-  
-  <a href="https://www.flaticon.com/br/icones-gratis/html">
-  <img width="40" src="https://github.com/user-attachments/assets/d94d21a1-f4cc-45db-a6d9-5996d732b3d6" /></a>
-  
-  <a href="https://www.flaticon.com/br/icones-gratis/javascript">
-  <img width="40" src="https://github.com/user-attachments/assets/a16a2097-07e6-41df-b092-31b5b5740397"></a>
-  
- <a href="https://www.flaticon.com/br/icones-gratis/html">
- <img width="40" src="https://github.com/user-attachments/assets/1b78a7f0-3c5c-4c21-8a61-820d64c9d672" /></a>
- 
-  <a href="https://icons8.com/icons/set/pycharm">
-  <img width="40" src="https://img.icons8.com/?size=100&id=9OGIyU8hrxW5&format=png&color=000000" /></a>
-  
- <a href="https://icons8.com/icons/set/pycharm">
-  <img width="40" src="https://img.icons8.com/?size=100&id=b4Y5rs3iBGqE&format=png&color=000000" /></a>
-  
-</p>
+<table align="center">
+  <tr>
+  <td>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank"><img width="40" src="https://api.iconify.design/devicon/html5.svg" /></a>
+  </td>
+  <td>
+      <strong>HTML</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank"><img width="40" src="https://api.iconify.design/devicon/css3.svg" /></a>
+  </td>
+  <td>
+      <strong>CSS</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank"><img width="40" src="https://api.iconify.design/devicon/javascript.svg" /></a>
+  </td>
+  <td>
+      <strong>JavaScript</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://www.java.com/pt-BR/" target="_blank"><img width="40" src="https://api.iconify.design/devicon/java.svg" /></a>
+  </td>
+  <td>
+      <strong>Java</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://www.python.org/" target="_blank"><img width="40" src="https://api.iconify.design/devicon/python.svg" /></a>
+  </td>
+  <td>
+      <strong>Python</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://pt.wikipedia.org/wiki/SQL" target="_blank"><img width="40" src="https://api.iconify.design/devicon/azuresqldatabase.svg" /></a>
+  </td>
+  <td>
+      <strong>SQL</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://git-scm.com/" target="_blank"><img width="40" src="https://api.iconify.design/devicon/git.svg" /></a>
+  </td>
+  <td>
+      <strong>Git</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+
+  <!-- O ícone do GitHub é preto e sumiria no tema escuro, por isso ganhou a cor cinza com ?color=%238b949e -->
+  <tr>
+  <td>
+  <a href="https://github.com/" target="_blank"><img width="40" src="https://api.iconify.design/simple-icons/github.svg?color=%238b949e" /></a>
+  </td>
+  <td>
+      <strong>GitHub</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+</table>
+
+<h2 align="center">Inteligência Artificial e Automação</h2>
+
+<table align="center">
+  <tr>
+  <td>
+  <a href="https://claude.ai/" target="_blank"><img width="40" src="https://api.iconify.design/devicon/claude.svg" /></a>
+  </td>
+  <td>
+      <strong>Claude</strong>
+  </td>
+  <td>
+      ⭐⭐⭐ Avançado
+  </td>
+  </tr>
+
+  <!-- Mesmo caso do GitHub: ícone preto, então recebeu a cor verde do ChatGPT com ?color=%2310a37f -->
+  <tr>
+  <td>
+  <a href="https://chatgpt.com/" target="_blank"><img width="40" src="https://api.iconify.design/simple-icons/openai.svg?color=%2310a37f" /></a>
+  </td>
+  <td>
+      <strong>ChatGPT</strong>
+  </td>
+  <td>
+      ⭐⭐ Intermediário
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <a href="https://n8n.io/" target="_blank"><img width="40" src="https://api.iconify.design/devicon/n8n.svg" /></a>
+  </td>
+  <td>
+      <strong>N8N</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+</table>
+
+<h2 align="center">Suporte e Segurança</h2>
+
+<!-- Aqui não tem <a> em volta do <img> porque são áreas de conhecimento, não um site ou programa específico para linkar -->
+<table align="center">
+  <tr>
+  <td>
+  <img width="40" src="https://api.iconify.design/flat-color-icons/customer-support.svg" />
+  </td>
+  <td>
+      <strong>Suporte de TI</strong>
+  </td>
+  <td>
+      ⭐⭐ Intermediário
+  </td>
+  </tr>
+
+  <tr>
+  <td>
+  <img width="40" src="https://api.iconify.design/fluent-emoji-flat/locked-with-key.svg" />
+  </td>
+  <td>
+      <strong>Cibersegurança</strong>
+  </td>
+  <td>
+      ⭐ Básico
+  </td>
+  </tr>
+</table>
 
 <h2 align="center">Redes Sociais para Entrar em Contato</h2>
 
