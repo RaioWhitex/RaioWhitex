@@ -13,7 +13,7 @@
 <div align="center">
 
 <!-- BANNER DA SHINNARE: gerado todo dia a partir de assets/banner-modelo.svg (com seguidores e contribuições atualizados) -->
-<img src="profile/banner.svg?v=202612021717" width="100%" alt="SHINNARE — Gustavo Steferson · Cofundador da SHINNARE · Tecnologia, automação e dados · Adaptar é a nossa natureza."/>
+<img src="profile/banner.svg?v=202612021720" width="100%" alt="SHINNARE — Gustavo Steferson · Cofundador da SHINNARE · Tecnologia, automação e dados · Adaptar é a nossa natureza."/>
 
 <br/><br/>
 
@@ -50,7 +50,7 @@
 <!-- PROJETOS: 3 cartões lado a lado, cada um com o link do projeto -->
 <img src="assets/titulo-projetos.svg" width="100%" alt="Projetos em destaque"/>
 
-<a href="https://shinnare.vercel.app" target="_blank"><img src="assets/projeto-shinnare.svg?v=202612021717" width="32%" alt="SHINNARE"/></a>
+<a href="https://shinnare.vercel.app" target="_blank"><img src="assets/projeto-shinnare.svg?v=202612021720" width="32%" alt="SHINNARE"/></a>
 <a href="https://studiofabychaves.com.br" target="_blank"><img src="assets/projeto-studio.svg" width="32%" alt="Studio Faby Chaves"/></a>
 <a href="https://raiowhitex.github.io/portfolio-/" target="_blank"><img src="assets/projeto-portfolio.svg" width="32%" alt="Portfólio"/></a>
 
