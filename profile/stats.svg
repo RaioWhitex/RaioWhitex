@@ -35,9 +35,9 @@
 <rect x="279.5" y="112" width="212" height="150" rx="16" fill="#121212" stroke="#d4af37" stroke-opacity="0.9"/>
 <circle class="ringA" cx="385.5" cy="156" r="26" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="164"/>
 <g class="flame"><svg x="371.5" y="142" width="28" height="28" viewBox="0 0 24 24"><path fill="#f5d27a" d="M17.66 11.2c-.23-.3-.51-.56-.77-.82c-.67-.6-1.43-1.03-2.07-1.66C13.33 7.26 13 4.85 13.95 3c-.95.23-1.78.75-2.49 1.32c-2.59 2.08-3.61 5.75-2.39 8.9c.04.1.08.2.08.33c0 .22-.15.42-.35.5c-.23.1-.47.04-.66-.12a.6.6 0 0 1-.14-.17c-1.13-1.43-1.31-3.48-.55-5.12C5.78 10 4.87 12.3 5 14.47c.06.5.12 1 .29 1.5c.14.6.41 1.2.71 1.73c1.08 1.73 2.95 2.97 4.96 3.22c2.14.27 4.43-.12 6.07-1.6c1.83-1.66 2.47-4.32 1.53-6.6l-.13-.26c-.21-.46-.77-1.26-.77-1.26m-3.16 6.3c-.28.24-.74.5-1.1.6c-1.12.4-2.24-.16-2.9-.82c1.19-.28 1.9-1.16 2.11-2.05c.17-.8-.15-1.46-.28-2.23c-.12-.74-.1-1.37.17-2.06c.19.38.39.76.63 1.06c.77 1 1.98 1.44 2.24 2.8c.04.14.06.28.06.43c.03.82-.33 1.72-.93 2.27"/></svg></g>
-<text x="385.5" y="216" text-anchor="middle" class="t800" font-size="28" fill="#f5d27a">1 dia</text>
+<text x="385.5" y="216" text-anchor="middle" class="t800" font-size="28" fill="#f5d27a">0 dias</text>
 <text x="385.5" y="236" text-anchor="middle" class="t600" font-size="10.5" letter-spacing="1.6" fill="#d4af37">SEQUÊNCIA ATUAL</text>
-<text x="385.5" y="253" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">2 dez. 2026 – 2 dez. 2026</text></g>
+<text x="385.5" y="253" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">comece hoje!</text></g>
 <g class="pop" style="animation-delay:0.24s">
 <rect x="508.5" y="112" width="212" height="150" rx="16" fill="#121212" stroke="#d4af37" stroke-opacity="0.35"/>
 <circle cx="614.5" cy="156" r="26" fill="#1a1608" stroke="#d4af37" stroke-opacity=".5"/>
@@ -94,15 +94,14 @@
 <text x="540.5" y="525" text-anchor="end" class="t400" font-size="9.5" fill="#a8a29e">5</text>
 <line x1="548.5" y1="556" x2="925.5" y2="556" stroke="#2a2a2a" stroke-dasharray="3 4"/>
 <text x="540.5" y="560" text-anchor="end" class="t400" font-size="9.5" fill="#a8a29e">0</text>
-<path d="M548.5 556.0 L561.5 548.6 L574.5 556.0 L587.5 541.3 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 556.0 L834.5 556.0 L847.5 556.0 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 416.0 L912.5 556.0 L925.5 489.7 L925.5 556 L548.5 556 Z" fill="url(#area)"/>
-<path class="draw" d="M548.5 556.0 L561.5 548.6 L574.5 556.0 L587.5 541.3 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 556.0 L834.5 556.0 L847.5 556.0 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 416.0 L912.5 556.0 L925.5 489.7" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000"/>
-<circle class="dot" style="animation-delay:1.03s" cx="561.5" cy="548.6" r="3" fill="#f5d27a"/>
-<circle class="dot" style="animation-delay:1.09s" cx="587.5" cy="541.3" r="3" fill="#f5d27a"/>
-<circle class="dot" style="animation-delay:1.81s" cx="899.5" cy="416.0" r="3" fill="#f5d27a"/>
-<circle class="dot" style="animation-delay:1.87s" cx="925.5" cy="489.7" r="3" fill="#f5d27a"/>
-<text x="548.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">03/11</text>
-<text x="678.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">13/11</text>
-<text x="808.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">23/11</text>
-<text x="925.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">02/12</text>
-<text x="500" y="626" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">Atualizado automaticamente em 02/12/2026</text>
+<path d="M548.5 556.0 L561.5 541.3 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 556.0 L834.5 556.0 L847.5 556.0 L860.5 556.0 L873.5 416.0 L886.5 556.0 L899.5 489.7 L912.5 556.0 L925.5 556.0 L925.5 556 L548.5 556 Z" fill="url(#area)"/>
+<path class="draw" d="M548.5 556.0 L561.5 541.3 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 556.0 L834.5 556.0 L847.5 556.0 L860.5 556.0 L873.5 416.0 L886.5 556.0 L899.5 489.7 L912.5 556.0 L925.5 556.0" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000"/>
+<circle class="dot" style="animation-delay:1.03s" cx="561.5" cy="541.3" r="3" fill="#f5d27a"/>
+<circle class="dot" style="animation-delay:1.75s" cx="873.5" cy="416.0" r="3" fill="#f5d27a"/>
+<circle class="dot" style="animation-delay:1.81s" cx="899.5" cy="489.7" r="3" fill="#f5d27a"/>
+<text x="548.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">05/11</text>
+<text x="678.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">15/11</text>
+<text x="808.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">25/11</text>
+<text x="925.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">04/12</text>
+<text x="500" y="626" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">Atualizado automaticamente em 04/12/2026</text>
 </svg>
