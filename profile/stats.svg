@@ -94,13 +94,13 @@
 <text x="540.5" y="525" text-anchor="end" class="t400" font-size="9.5" fill="#a8a29e">5</text>
 <line x1="548.5" y1="556" x2="925.5" y2="556" stroke="#2a2a2a" stroke-dasharray="3 4"/>
 <text x="540.5" y="560" text-anchor="end" class="t400" font-size="9.5" fill="#a8a29e">0</text>
-<path d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 556.0 L834.5 416.0 L847.5 556.0 L860.5 489.7 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 556.0 L925.5 556 L548.5 556 Z" fill="url(#area)"/>
-<path class="draw" d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 556.0 L834.5 416.0 L847.5 556.0 L860.5 489.7 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 556.0" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000"/>
-<circle class="dot" style="animation-delay:1.66s" cx="834.5" cy="416.0" r="3" fill="#f5d27a"/>
-<circle class="dot" style="animation-delay:1.72s" cx="860.5" cy="489.7" r="3" fill="#f5d27a"/>
-<text x="548.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">08/11</text>
-<text x="678.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">18/11</text>
-<text x="808.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">28/11</text>
-<text x="925.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">07/12</text>
-<text x="500" y="626" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">Atualizado automaticamente em 07/12/2026</text>
+<path d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 416.0 L834.5 556.0 L847.5 489.7 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 556.0 L925.5 556 L548.5 556 Z" fill="url(#area)"/>
+<path class="draw" d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 556.0 L821.5 416.0 L834.5 556.0 L847.5 489.7 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 556.0" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000"/>
+<circle class="dot" style="animation-delay:1.63s" cx="821.5" cy="416.0" r="3" fill="#f5d27a"/>
+<circle class="dot" style="animation-delay:1.69s" cx="847.5" cy="489.7" r="3" fill="#f5d27a"/>
+<text x="548.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">09/11</text>
+<text x="678.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">19/11</text>
+<text x="808.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">29/11</text>
+<text x="925.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">08/12</text>
+<text x="500" y="626" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">Atualizado automaticamente em 08/12/2026</text>
 </svg>
