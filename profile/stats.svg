@@ -28,7 +28,7 @@
 <rect x="50.5" y="112" width="212" height="150" rx="16" fill="#121212" stroke="#d4af37" stroke-opacity="0.35"/>
 <circle cx="156.5" cy="156" r="26" fill="#1a1608" stroke="#d4af37" stroke-opacity=".5"/>
 <g class=""><svg x="142.5" y="142" width="28" height="28" viewBox="0 0 24 24"><path fill="#d4af37" d="M17 12a5 5 0 0 1-4 4.9V21h-2v-4.1a5 5 0 0 1 0-9.8V3h2v4.1a5 5 0 0 1 4 4.9m-5-3a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3"/></svg></g>
-<text x="156.5" y="216" text-anchor="middle" class="t800" font-size="28" fill="#f5f5f5">455</text>
+<text x="156.5" y="216" text-anchor="middle" class="t800" font-size="28" fill="#f5f5f5">456</text>
 <text x="156.5" y="236" text-anchor="middle" class="t600" font-size="10.5" letter-spacing="1.6" fill="#d4af37">CONTRIBUIÇÕES</text>
 <text x="156.5" y="253" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">24 mar. 2026 – hoje</text></g>
 <g class="pop" style="animation-delay:0.12s">
@@ -53,7 +53,7 @@
 <text x="843.5" y="236" text-anchor="middle" class="t600" font-size="10.5" letter-spacing="1.6" fill="#d4af37">REPOSITÓRIOS</text>
 <text x="843.5" y="253" text-anchor="middle" class="t400" font-size="10.5" fill="#a8a29e">públicos</text></g>
 <rect x="50.5" y="278" width="212" height="40" rx="20" fill="#0f0f0f" stroke="#d4af37" stroke-opacity=".25"/>
-<svg x="66.5" y="289" width="18" height="18" viewBox="0 0 24 24"><path fill="#d4af37" d="M17 12a5 5 0 0 1-4 4.9V21h-2v-4.1a5 5 0 0 1 0-9.8V3h2v4.1a5 5 0 0 1 4 4.9m-5-3a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3"/></svg><text x="92.5" y="303" class="t600" font-size="12.5" fill="#f5f5f5">355 commits <tspan fill="#a8a29e" class="t400">em 12 meses</tspan></text>
+<svg x="66.5" y="289" width="18" height="18" viewBox="0 0 24 24"><path fill="#d4af37" d="M17 12a5 5 0 0 1-4 4.9V21h-2v-4.1a5 5 0 0 1 0-9.8V3h2v4.1a5 5 0 0 1 4 4.9m-5-3a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3"/></svg><text x="92.5" y="303" class="t600" font-size="12.5" fill="#f5f5f5">356 commits <tspan fill="#a8a29e" class="t400">em 12 meses</tspan></text>
 <rect x="279.5" y="278" width="212" height="40" rx="20" fill="#0f0f0f" stroke="#d4af37" stroke-opacity=".25"/>
 <svg x="295.5" y="289" width="18" height="18" viewBox="0 0 24 24"><path fill="#d4af37" d="M6 3a3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83v6.34c1.17.41 2 1.52 2 2.83a3 3 0 0 1-3 3a3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V8.83A2.99 2.99 0 0 1 3 6a3 3 0 0 1 3-3m0 2a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1m0 12a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1m15 1a3 3 0 0 1-3 3a3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V7h-2v3.25L10.75 6L15 1.75V5h2a2 2 0 0 1 2 2v8.17c1.17.41 2 1.52 2 2.83m-3-1a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1"/></svg><text x="321.5" y="303" class="t600" font-size="12.5" fill="#f5f5f5">4 pull requests <tspan fill="#a8a29e" class="t400"></tspan></text>
 <rect x="508.5" y="278" width="212" height="40" rx="20" fill="#0f0f0f" stroke="#d4af37" stroke-opacity=".25"/>
@@ -94,11 +94,11 @@
 <text x="540.5" y="525" text-anchor="end" class="t400" font-size="9.5" fill="#a8a29e">5</text>
 <line x1="548.5" y1="556" x2="925.5" y2="556" stroke="#2a2a2a" stroke-dasharray="3 4"/>
 <text x="540.5" y="560" text-anchor="end" class="t400" font-size="9.5" fill="#a8a29e">0</text>
-<path d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 416.0 L821.5 556.0 L834.5 489.7 L847.5 556.0 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 548.6 L925.5 556 L548.5 556 Z" fill="url(#area)"/>
-<path class="draw" d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 416.0 L821.5 556.0 L834.5 489.7 L847.5 556.0 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 548.6" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000"/>
+<path d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 416.0 L821.5 556.0 L834.5 489.7 L847.5 556.0 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 541.3 L925.5 556 L548.5 556 Z" fill="url(#area)"/>
+<path class="draw" d="M548.5 556.0 L561.5 556.0 L574.5 556.0 L587.5 556.0 L600.5 556.0 L613.5 556.0 L626.5 556.0 L639.5 556.0 L652.5 556.0 L665.5 556.0 L678.5 556.0 L691.5 556.0 L704.5 556.0 L717.5 556.0 L730.5 556.0 L743.5 556.0 L756.5 556.0 L769.5 556.0 L782.5 556.0 L795.5 556.0 L808.5 416.0 L821.5 556.0 L834.5 489.7 L847.5 556.0 L860.5 556.0 L873.5 556.0 L886.5 556.0 L899.5 556.0 L912.5 556.0 L925.5 541.3" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000"/>
 <circle class="dot" style="animation-delay:1.6s" cx="808.5" cy="416.0" r="3" fill="#f5d27a"/>
 <circle class="dot" style="animation-delay:1.66s" cx="834.5" cy="489.7" r="3" fill="#f5d27a"/>
-<circle class="dot" style="animation-delay:1.87s" cx="925.5" cy="548.6" r="3" fill="#f5d27a"/>
+<circle class="dot" style="animation-delay:1.87s" cx="925.5" cy="541.3" r="3" fill="#f5d27a"/>
 <text x="548.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">10/11</text>
 <text x="678.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">20/11</text>
 <text x="808.5" y="578" text-anchor="middle" class="t400" font-size="10" fill="#a8a29e">30/11</text>
