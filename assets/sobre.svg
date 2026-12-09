@@ -32,30 +32,77 @@
 </defs>
 <rect x="1" y="1" width="998" height="494" rx="20" fill="#0a0a0a"/><rect x="1" y="1" width="998" height="494" rx="20" fill="none" stroke="url(#gGold)" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="1" y="1" width="998" height="494" rx="20" fill="url(#glow)"/>
+
 <text x="500.0" y="70" text-anchor="middle" class="title" fill="url(#gGold)">SOBRE MIM</text>
+
 <rect x="330.0" y="87.4" width="156" height="1.2" fill="url(#gGoldH)"/>
 <rect x="514.0" y="87.4" width="156" height="1.2" fill="url(#gGoldH)"/>
 <path d="M500.0 82 L506.0 88 L500.0 94 L494.0 88 Z" fill="#d4af37"/>
-<text x="500.0" y="148" text-anchor="middle" class="ti" font-size="21" fill="#f5d27a">“Tecnologia que automatiza processos e gera resultado.”</text>
-<text x="500.0" y="198" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">Sou estudante de <tspan class="t700" fill="#f5f5f5">Análise </tspan><tspan class="t700" fill="#f5f5f5">e </tspan><tspan class="t700" fill="#f5f5f5">Desenvolvimento </tspan><tspan class="t700" fill="#f5f5f5">de </tspan><tspan class="t700" fill="#f5f5f5">Sistemas </tspan>e atuo como <tspan class="t700" fill="#f5f5f5">Auxiliar </tspan><tspan class="t700" fill="#f5f5f5">de </tspan><tspan class="t700" fill="#f5f5f5">TI.</tspan></text>
-<text x="500.0" y="227" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">Venho construindo experiência em lógica de programação, desenvolvimento web, banco</text>
-<text x="500.0" y="256" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">de dados e engenharia de software, e já aplico isso em projetos reais: crio sites para clientes</text>
-<text x="500.0" y="285" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">na <tspan class="t700" fill="#f5d27a">SHINNARE, </tspan>empresa que fundei com um sócio. Meu objetivo é atuar na interseção entre</text>
-<text x="500.0" y="314" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1"><tspan class="t700" fill="#f5d27a">TI </tspan><tspan class="t700" fill="#f5d27a">e </tspan><tspan class="t700" fill="#f5d27a">finanças, </tspan>com foco em <tspan class="t700" fill="#f5d27a">automação </tspan><tspan class="t700" fill="#f5d27a">de </tspan><tspan class="t700" fill="#f5d27a">processos </tspan><tspan class="t700" fill="#f5d27a">(RPA) </tspan>e desenvolvimento de</text>
-<text x="500.0" y="343" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1"><tspan class="t700" fill="#f5d27a">sistemas </tspan><tspan class="t700" fill="#f5d27a"></tspan></text>
+
+<!-- FRASE DE IMPACTO -->
+
+<text x="500.0" y="132" text-anchor="middle" class="ti" font-size="21" fill="#f5d27a">“Transformar necessidades em soluções, tecnologia em oportunidades</text>
+
+<text x="500.0" y="158" text-anchor="middle" class="ti" font-size="21" fill="#f5d27a">e conhecimento em resultados.”</text>
+
+<!-- SOBRE MIM -->
+
+<text x="500.0" y="190" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">Sou estudante de <tspan class="t700" fill="#f5f5f5">Análise e Desenvolvimento de Sistemas</tspan>, atuo como <tspan class="t700" fill="#f5f5f5">Auxiliar de TI</tspan> e sou</text>
+
+<text x="500.0" y="214" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">cofundador da <tspan class="t700" fill="#f5d27a">SHINNARE.</tspan> Busco construir uma formação multidisciplinar em tecnologia,</text>
+
+<text x="500.0" y="238" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">ampliando meus conhecimentos em <tspan class="t700" fill="#f5d27a">infraestrutura, redes de computadores, cibersegurança,</tspan></text>
+
+<text x="500.0" y="262" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1"><tspan class="t700" fill="#f5d27a">desenvolvimento de sistemas e automação.</tspan></text>
+
+<text x="500.0" y="291" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">Acredito que a tecnologia vai além da implementação de ferramentas: ela deve solucionar</text>
+
+<text x="500.0" y="315" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">problemas reais, <tspan class="t700" fill="#f5f5f5">otimizar operações, reduzir custos e gerar valor</tspan> para pessoas e empresas.</text>
+
+<text x="500.0" y="344" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">Meu objetivo é unir <tspan class="t700" fill="#f5d27a">conhecimento técnico, visão estratégica e mentalidade empreendedora</tspan></text>
+
+<text x="500.0" y="368" text-anchor="middle" class="t400" font-size="17" fill="#d6d3d1">para desenvolver soluções eficientes, seguras e capazes de <tspan class="t700" fill="#f5d27a">transformar negócios.</tspan></text>
+
+<!-- CARD 01 - ATUALMENTE -->
+
 <rect x="45.0" y="394" width="290" height="68" rx="14" fill="#121212" stroke="#d4af37" stroke-opacity=".35"/>
+
 <circle cx="81.0" cy="428" r="20" fill="#1a1608" stroke="url(#gGold)" stroke-width="1.2"/>
-<svg x="69.0" y="416" width="24" height="24" viewBox="0 0 24 24"><path fill="#d4af37" d="M20 6c.58 0 1.05.2 1.42.59c.38.41.58.86.58 1.41v11c0 .55-.2 1-.58 1.41c-.37.39-.84.59-1.42.59H4c-.58 0-1.05-.2-1.42-.59C2.2 20 2 19.55 2 19V8c0-.55.2-1 .58-1.41C2.95 6.2 3.42 6 4 6h4V4c0-.58.2-1.05.58-1.42C8.95 2.2 9.42 2 10 2h4c.58 0 1.05.2 1.42.58c.38.37.58.84.58 1.42v2zM4 8v11h16V8zm10-2V4h-4v2z"/></svg>
+
+<svg x="69.0" y="416" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="#d4af37" d="M20 6c.58 0 1.05.2 1.42.59c.38.41.58.86.58 1.41v11c0 .55-.2 1-.58 1.41c-.37.39-.84.59-1.42.59H4c-.58 0-1.05-.2-1.42-.59C2.2 20 2 19.55 2 19V8c0-.55.2-1 .58-1.41C2.95 6.2 3.42 6 4 6h4V4c0-.58.2-1.05.58-1.42C8.95 2.2 9.42 2 10 2h4c.58 0 1.05.2 1.42.58c.38.37.58.84.58 1.42v2zM4 8v11h16V8zm10-2V4h-4v2z"/>
+</svg>
+
 <text x="113.0" y="423" class="t700" font-size="11" letter-spacing="2" fill="#d4af37">ATUALMENTE</text>
+
 <text x="113.0" y="444" class="t600" font-size="14.5" fill="#f5f5f5">Auxiliar de TI · Mobilitex</text>
+
+<!-- CARD 02 - EMPREENDEDOR -->
+
 <rect x="355.0" y="394" width="290" height="68" rx="14" fill="#121212" stroke="#d4af37" stroke-opacity=".35"/>
+
 <circle cx="391.0" cy="428" r="20" fill="#1a1608" stroke="url(#gGold)" stroke-width="1.2"/>
-<svg x="379.0" y="416" width="24" height="24" viewBox="0 0 24 24"><path fill="#d4af37" d="m13.16 22.19l-1.66-3.84c1.6-.58 3.07-1.35 4.43-2.27l-2.78 6.11m-7.5-9.69l-3.84-1.65l6.11-2.78C7 9.43 6.23 10.91 5.65 12.5M20 4c-2.96-.22-5.2.83-7.55 3.31c-2.36 2.47-3.36 4.5-3.95 6.04l2.17 2.1c2.29-.87 4.33-2.18 6.03-3.89C20 8.27 20.17 5.4 20 4m-9 1.9c2.63-2.8 7-4.82 10.66-3.55c0 0 2.12 4.96-3.55 10.65c-2.2 2.17-4.58 3.5-6.72 4.34c-.24.09-1.15.39-2.13-.46l-2.13-2.13c-.56-.56-.74-1.38-.47-2.13C7.5 10.5 8.41 8.69 11 5.9M6.25 22H4.84l4.09-4.1c.3.21.63.36.97.45zM2 22v-1.41l4.77-4.78l1.43 1.42L3.41 22zm0-2.83v-1.42l3.65-3.65c.09.35.24.68.45.97zM16 6a2 2 0 0 1 2 2c0 1.11-.89 2-2 2a2 2 0 1 1 0-4"/></svg>
+
+<svg x="379.0" y="416" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="#d4af37" d="m13.16 22.19l-1.66-3.84c1.6-.58 3.07-1.35 4.43-2.27l-2.78 6.11m-7.5-9.69l-3.84-1.65l6.11-2.78C7 9.43 6.23 10.91 5.65 12.5M20 4c-2.96-.22-5.2.83-7.55 3.31c-2.36 2.47-3.36 4.5-3.95 6.04l2.17 2.1c2.29-.87 4.33-2.18 6.03-3.89C20 8.27 20.17 5.4 20 4m-9 1.9c2.63-2.8 7-4.82 10.66-3.55c0 0 2.12 4.96-3.55 10.65c-2.2 2.17-4.58 3.5-6.72 4.34c-.24.09-1.15.39-2.13-.46l-2.13-2.13c-.56-.56-.74-1.38-.47-2.13C7.5 10.5 8.41 8.69 11 5.9M6.25 22H4.84l4.09-4.1c.3.21.63.36.97.45zM2 22v-1.41l4.77-4.78l1.43 1.42L3.41 22zm0-2.83v-1.42l3.65-3.65c.09.35.24.68.45.97zM16 6a2 2 0 0 1 2 2c0 1.11-.89 2-2 2a2 2 0 1 1 0-4"/>
+</svg>
+
 <text x="423.0" y="423" class="t700" font-size="11" letter-spacing="2" fill="#d4af37">EMPREENDEDOR</text>
+
 <text x="423.0" y="444" class="t600" font-size="14.5" fill="#f5f5f5">Cofundador da SHINNARE</text>
+
+<!-- CARD 03 - PROPÓSITO -->
+
 <rect x="665.0" y="394" width="290" height="68" rx="14" fill="#121212" stroke="#d4af37" stroke-opacity=".35"/>
+
 <circle cx="701.0" cy="428" r="20" fill="#1a1608" stroke="url(#gGold)" stroke-width="1.2"/>
-<svg x="689.0" y="416" width="24" height="24" viewBox="0 0 24 24"><path fill="#d4af37" d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1"/></svg>
-<text x="733.0" y="423" class="t700" font-size="11" letter-spacing="2" fill="#d4af37">OBJETIVO</text>
-<text x="733.0" y="444" class="t600" font-size="14.5" fill="#f5f5f5">RPA e Sistemas Financeiros</text>
+
+<svg x="689.0" y="416" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="#d4af37" d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1"/>
+</svg>
+
+<text x="733.0" y="423" class="t700" font-size="11" letter-spacing="2" fill="#d4af37">PROPÓSITO</text>
+
+<text x="733.0" y="444" class="t600" font-size="14.5" fill="#f5f5f5">Tecnologia e Resultados</text>
+
 </svg>
